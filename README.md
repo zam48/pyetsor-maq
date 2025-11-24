@@ -414,12 +414,16 @@
 </head>
 <body>
     <div class="container">
+<form
+  action="https://formspree.io/f/mvgnzwqo"
+  method="POST"
+>
         <div class="header">
             <h1>📊 Прашалник: Баланс Приватен - Професионален Живот</h1>
             <p>Генерација X (44-59 години)</p>
             <p style="margin-top: 15px; font-size: 14px;">
                 Овој прашалник има за цел да го истражи балансот помеѓу приватниот и професионалниот живот 
-                за да се разбере како се постигнува оптимално задоволство во животот. Do të zgjasë rreth 8-10 minuta.
+                за да се разбере како се постигнува оптимално задоволство во животот. Ке трае 8-10 минути.
             </p>
             <div class="progress-bar">
                 <div class="progress-fill" id="progressFill"></div>
@@ -998,15 +1002,15 @@
                     </label>
                     <div class="radio-group">
                         <label class="radio-option">
-                            <input type="radio" name="q15" value="Jeta profesionale" required>
+                            <input type="radio" name="q15" value="Професионален живот" required>
                             <span>Професионален живот (работата зазема поголемиот дел од времето и енергијата)</span>
                         </label>
                         <label class="radio-option">
-                            <input type="radio" name="q15" value="Jeta private" required>
+                            <input type="radio" name="q15" value="Приватен живот" required>
                             <span>Приватен живот (семејството и личното време се приоритет)</span>
                         </label>
                         <label class="radio-option">
-                            <input type="radio" name="q15" value="Të ekuilibruara" required>
+                            <input type="radio" name="q15" value="Балансирани" required>
                             <span>Балансирани (добар баланс помеѓу двете)</span>
                         </label>
                     </div>
@@ -1071,7 +1075,7 @@
                 <div class="question">
                     <label class="question-label">
                         <span class="question-number">17.</span>
-                        Со какви предизвици се соочувате në arritjen e balancës? (Zgjidhni deri në 3)
+                        Со какви предизвици се соочувате во постигнување на балансот? (одберете до 3)
                     </label>
                     <div class="checkbox-group" id="q17-group">
                         <label class="checkbox-option">
@@ -1196,7 +1200,7 @@
                 <div class="question">
                     <label class="question-label">
                         <span class="question-number">19.</span>
-                        Кои од овие стратегии i aplikoni për të ruajtur balancën?
+                        Кои од овие стратегии ги користите за да постигните баланс?
                     </label>
                     <div class="checkbox-group">
                         <label class="checkbox-option">
@@ -1235,7 +1239,7 @@
                         <span class="question-number">20.</span>
                         Ако можете да промените една работа за да го подобрите вашиот баланс работа-живот, што би било?
                     </label>
-                    <textarea name="q20" placeholder="Shkruani përgjigjen tuaj këtu..."></textarea>
+                    <textarea name="q20" placeholder="Одговорете тука..."></textarea>
                 </div>
 
                 <div class="question">
@@ -1268,9 +1272,9 @@
                     </label>
                     <p style="font-size: 14px; color: #666; margin-bottom: 10px;">
                         Примери: Грижа за постари родители, финансиска поддршка на возрасни деца, 
-                        економски притисок, технолошки промени на работа, etj.
+                        економски притисок, технолошки промени на работа, итн.
                     </p>
-                    <textarea name="q22" placeholder="Shkruani përgjigjen tuaj këtu..."></textarea>
+                    <textarea name="q22" placeholder="Одговорете тука..."></textarea>
                 </div>
 
                 <div class="question">
@@ -1337,7 +1341,7 @@
                         <span class="question-number">24.</span>
                         Коментари, мислења или дополнително искуство што сакате да го споделите:
                     </label>
-                    <textarea name="q24" placeholder="Shkruani përgjigjen tuaj këtu..."></textarea>
+                    <textarea name="q24" placeholder="Одговорете тука..."></textarea>
                 </div>
 
                 <div class="buttons">
@@ -1351,13 +1355,13 @@
                 <div class="results-icon">✅</div>
                 <h2>Ви благодариме за вашето време!</h2>
                 <p>
-                    Вашите одговори ќе помогнат во подобро разбирање на предизвиците dhe mundësive 
-                    për arritjen e një bilanci të shëndetshëm ndërmjet jetës profesionale dhe asaj private 
-                    tek Gjenerata X.
+                    Вашите одговори ќе помогнат во подобро разбирање на предизвиците и можности 
+                    за постигнување на здрав баланс помеѓу приватниот и деловниот 
+                    живот кај Генерација Х.
                 </p>
 
                 <div class="summary-card" id="summaryCard" style="display: none;">
-                    <h3>📊 Përmbledhje e Përgjigjeve Tuaja</h3>
+                    <h3>📊 Збир на вашите одговори</h3>
                     <div id="summaryContent"></div>
                 </div>
 
@@ -1366,6 +1370,7 @@
                 <button class="download-btn" onclick="location.reload()" style="background: #6c757d;">🔄 Почни одново</button>
             </div>
         </div>
+</form>
     </div>
 
     <script>
@@ -1673,11 +1678,11 @@
             
             // Pyetjet kryesore për përmbledhje
             const keyQuestions = {
-                'q8': 'Kënaqësia në punë',
-                'q9': 'Stresi në punë',
-                'q12': 'Cilësia e kohës familjare',
-                'q14': 'Bilanci punë-jetë',
-                'q16': 'Kënaqësia e përgjithshme'
+                'q8': 'Задоволство на работа',
+                'q9': 'Стрес на работа',
+                'q12': 'Квалитет на време со семјтсвото',
+                'q14': 'Биланс работа-приватност',
+                'q16': 'Општо задоволство'
             };
 
             for (let key in keyQuestions) {
@@ -1691,7 +1696,7 @@
 
             if (surveyData['q15']) {
                 html += `<div class="summary-item">
-                    <span class="summary-label">Dominimi:</span>
+                    <span class="summary-label">Доминација:</span>
                     <span class="summary-value">${surveyData['q15']}</span>
                 </div>`;
             }
